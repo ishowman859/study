@@ -52,3 +52,22 @@ C가 유한집합이라면 C의 모든 부분집합을 모은 집합을 이 집�
 3. This issue is better left to the next chapter.
 
 </details>
+
+### 3. be closed under ~는 연산 결과가 어디에 속한다는 뜻일까?
+
+> … is sufficiently rich to include all possible events of interest and is closed under complements and countable unions of these events.
+
+그 사건족은 관심 있는 모든 사건을 포함할 만큼 충분히 풍부하며, 여집합과 가산 합집합 연산에 대해 닫혀 있다.
+
+- **sufficiently rich to include …** → …을 포함할 만큼 충분히 풍부하다.
+- **is … and is …** → 두 서술어의 주어는 모두 사건족이다.
+- **be closed under ~** → ~ 연산을 해도 결과가 다시 같은 모임의 원소가 된다.
+
+표본공간이 $C$이고 사건족이 $\mathcal F$일 때,
+
+- 여집합을 취하면 $A \in \mathcal F \Rightarrow C \setminus A \in \mathcal F$.
+- 각 $A_n$이 $\mathcal F$에 속하면 $\bigcup_{n=1}^{\infty} A_n \in \mathcal F$.
+
+**응용**　The integers are closed under subtraction. → 정수 두 개를 빼면 결과도 정수다.
+
+**복습**　합집합이 $C$의 부분집합이라는 말만으로 충분할까? → 닫혀 있음을 보이려면 그 합집합이 $\mathcal F$의 원소임을 보여야 한다.
